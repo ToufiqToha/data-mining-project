@@ -56,29 +56,7 @@ python 04_optimize_and_explain.py
 
 ---
 
-## 3. Beginner's GitHub Cheat Sheet (So Nobody Loses Work)
-
-Whenever you make edits to a script or add report notes and want to sync with the team, always follow these **3 commands in order**:
-
-1. **Pull latest changes first** (always do this before editing so you don't overwrite someone else's work):
-   ```bash
-   git pull origin main
-   ```
-2. **Save your changes locally**:
-   ```bash
-   git add .
-   git commit -m "Short note about what you changed"
-   ```
-3. **Upload to GitHub**:
-   ```bash
-   git push origin main
-   ```
-
-> **Important:** Never upload your `.venv` folder to GitHub—our `.gitignore` file already blocks it automatically, so just leave `.gitignore` as it is!
-
----
-
-## 4. What We Still Need to Finish (Before End of January 2027)
+## 3. What We Still Need to Finish
 All coding and experiments are complete! Remaining tasks for the group:
 - [ ] **IEEE Conference Report (LaTeX, max 10 pages):** Write up the introduction, methodology (Modules 1–4), WEKA vs. Python comparison, SHAP explainability, and triage optimization discussion.
 - [ ] **Data Dictionary Appendix:** Document all 30 tumor features in a clean reference table (does not count toward the 10-page limit).
