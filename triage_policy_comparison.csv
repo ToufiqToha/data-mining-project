@@ -1,0 +1,4 @@
+Policy,Fast_Track,Specialist_Review,Routine_Clear,Malignant_Caught,Missed_Cancer_FN,False_FastTrack_FP,Realized_Cost
+1. Default Binary (p >= 0.50),39,0,75,39/42,3,0,60.0
+2. OOF Cost-Tuned Binary (p >= 0.13),48,0,66,41/42,1,7,27.0
+"3. MILP 3-Tier Triage (<=10% Review, n<=11)",45,11,58,42/42,0,4,7.85
